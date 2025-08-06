@@ -1,0 +1,282 @@
+# GridPulse Pro - Comprehensive .gitignore
+
+# ===== Dependencies =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ===== React Native / Expo =====
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# React Native
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.ipa
+*.apk
+
+# Metro
+.metro-health-check*
+
+# ===== Go Backend =====
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Go build cache
+go-build/
+
+# ===== Environment & Configuration =====
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# ===== IDE & Editor Files =====
+# VSCode
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Xcode
+*.xcworkspace
+*.xcodeproj
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+build/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Android Studio
+.gradle/
+local.properties
+*.hprof
+.cxx/
+*.apk
+*.aab
+
+# ===== OS Generated Files =====
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+*.lnk
+
+# Linux
+*~
+
+# ===== Logs =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===== Runtime Data =====
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ===== Coverage Directory =====
+coverage/
+*.lcov
+
+# ===== nyc Test Coverage =====
+.nyc_output
+
+# ===== Dependency Directories =====
+jspm_packages/
+
+# ===== TypeScript Cache =====
+*.tsbuildinfo
+
+# ===== Optional npm Cache Directory =====
+.npm
+
+# ===== Optional eslint Cache =====
+.eslintcache
+
+# ===== Optional Stylelint Cache =====
+.stylelintcache
+
+# ===== Microbundle Cache =====
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# ===== Optional REPL History =====
+.node_repl_history
+
+# ===== Output of 'npm pack' =====
+*.tgz
+
+# ===== Yarn Integrity File =====
+.yarn-integrity
+
+# ===== dotenv Environment Variables File =====
+.env.test
+
+# ===== parcel-bundler Cache =====
+.cache
+.parcel-cache
+
+# ===== Next.js Build Output =====
+.next
+out
+
+# ===== Nuxt.js Build / Generate Output =====
+.nuxt
+dist
+
+# ===== Storybook Build Outputs =====
+.out
+.storybook-out
+
+# ===== Temporary Folders =====
+tmp/
+temp/
+
+# ===== Database =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Docker =====
+.dockerignore
+
+# ===== Terraform =====
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# ===== Kubernetes =====
+*.kubeconfig
+
+# ===== Backup Files =====
+*.bak
+*.backup
+*.old
+
+# ===== Archive Files =====
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ===== Mobile App Specific =====
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# React Native
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.ipa
+*.apk
+
+# Metro
+.metro-health-check*
+
+# ===== Backend Specific =====
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go-build/
+
+# ===== Testing =====
+# Jest
+coverage/
+.nyc_output/
+
+# ===== Build Outputs =====
+build/
+dist/
+out/
+
+# ===== Cache Directories =====
+.cache/
+.parcel-cache/
+.metro-health-check*
+
+# ===== Local Development =====
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===== Generated Files =====
+*.generated.*
+*.min.*
+*.bundle.*
+
+# ===== Security =====
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+secrets.json
